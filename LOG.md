@@ -29,9 +29,9 @@ Mức AI: AI-2 khi làm việc với agent (hỏi đáp, lập plan); AI-0 khi d
 ## 3. Duyệt spec
 
 - Tên tệp spec: `docs/specs/task-search-filter.md`
-- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): ...
-- Điều đã sửa khi duyệt (nhờ agent sửa hay tự sửa tay, sửa gì): ...
-- `node check.mjs spec <tệp spec>` sau khi sửa: ...
+- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): `7/7 mục đạt`
+- Điều đã sửa khi duyệt (nhờ agent sửa hay tự sửa tay, sửa gì): Không cần sửa thêm; đã kiểm khớp đầy đủ với `requester-notes.md` và `data/tasks.json`.
+- `node check.mjs spec <tệp spec>` sau khi sửa: `7/7 mục đạt`
 
 ## 4. Lập plan
 
