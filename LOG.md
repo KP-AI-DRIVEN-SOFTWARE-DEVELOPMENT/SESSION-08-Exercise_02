@@ -36,8 +36,8 @@ Mức AI: AI-2 khi làm việc với agent (hỏi đáp, lập plan); AI-0 khi d
 ## 4. Lập plan
 
 - Tên tệp plan: `docs/plans/task-search-filter.md`
-- `node check.mjs plan <tệp plan>`: ...
-- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): ...
+- `node check.mjs plan <tệp plan>`: `7/7 mục đạt`
+- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): Plan chia 3 task nhỏ đúng thứ tự phụ thuộc (`src/utils/search.js` → `src/routes/tasks.js` → kiểm lỗi & `docs/api.md`), bỏ dấu `- ` trước `Run:` / `Expected:` để khớp bộ kiểm.
 
 ## 5. Số liệu
 
